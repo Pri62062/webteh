@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./pic/ChatGPT Image Aug 24, 2025, 11_03_18 PM.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h2 id="h2">CSS-Cascading Style Sheets</h2>
+    </header>
+    <main>
+        <div class="leftDiv">
+            <ul>
+                <li><a href="#intro-css">Introduction to CSS</a></li>
+                <li><a href="#type">Types of CSS</a></li>
+                <li><a href="#selectors">CSS Selectors</a></li>
+                <li><a href="#box">CSS Box Model</a></li>
+                <li><a href="#style">CSS Effects, Transitions, and Animations</a></li>
+            </ul>
+        </div>
+        <div class="rightDiv">
+            <section id="intro-css">
+                <h3>Introduction to CSS:</h3>
+                <p>
+                    CSS stands for <b>Cascading Style Sheets</b> and is a style sheet language used to describe the presentation of an HTML document. 
+                    While HTML provides the structure of a webpage, CSS controls its visual appearance, including colors, fonts, layouts, spacing, 
+                    and positioning of elements. CSS allows developers to separate content from design, making websites easier to maintain and more flexible. 
+                    It supports different types of styling: inline styles, internal styles within a &lt;style&gt; tag, and external stylesheets linked via the 
+                    &lt;link&gt; tag. By using CSS, web pages can be made visually attractive, responsive to different devices, and consistent across the entire website.
+                </p>
+            </section>
+            <br><br>
+            <section id="type">
+                <h3>Types of CSS:</h3>
+                <p>
+                    CSS can be applied to HTML in three main ways: <b>inline</b>, <b>internal</b>, and <b>external</b>. 
+                    Inline CSS is written directly inside an HTML tag using the <code>style</code> attribute, which applies styles to a single element. 
+                    Internal CSS is written inside a <code>&lt;style&gt;</code> tag within the HTML document’s <code>&lt;head&gt;</code> section and can style multiple elements on the same page. 
+                    External CSS is written in a separate <code>.css</code> file and linked to the HTML page using the <code>&lt;link&gt;</code> tag, allowing consistent styling across multiple pages of a website. 
+                    CSS rules consist of a <b>selector</b> that identifies the HTML element, a <b>property</b> that defines what to style, and a <b>value</b> that specifies the style. 
+                    By using these types of CSS, developers can create visually appealing, consistent, and maintainable web pages.
+                </p>
+            </section>
+            <br><br>
+            <section id="selectors">
+                <h3>Selectors in CSS:</h3>
+                <p>
+                    CSS selectors are used to identify the HTML elements to which styles will be applied. There are several types of selectors that make styling flexible and efficient. Element selectors apply styles to all elements of a particular type, for example, all <code>&lt;p&gt;</code> or <code>&lt;h1&gt;</code> tags. Class selectors, written with a period before the class name, allow you to style multiple elements sharing the same class, while ID selectors, written with a hash (#) before the ID, target a unique element on the page. Group selectors combine multiple selectors to apply the same style to several elements at once, and universal selectors apply styles to all elements on the page. Once the appropriate elements are selected, CSS properties control the appearance of these elements. Text and font properties such as <code>color</code>, <code>font-size</code>, <code>font-family</code>, <code>text-align</code>, and <code>text-decoration</code> allow you to adjust the text’s look. Background properties like <code>background-color</code>, <code>background-image</code>, and <code>background-repeat</code> enhance the visual design of sections. The box model, including <code>margin</code>, <code>padding</code>, <code>border</code>, <code>width</code>, and <code>height</code>, defines spacing and layout, while positioning and layout properties such as <code>display</code>, <code>position</code>, <code>float</code>, <code>flex</code>, and <code>grid</code> help arrange elements precisely on the page. CSS also supports interactive and visual effects using pseudo-classes like <code>:hover</code>, transitions, opacity changes, and shadows. By using selectors and properties efficiently, web developers can create visually appealing, consistent, and responsive web pages, enhancing user experience and ensuring that the design works across different devices and browsers.
+                </p>
+            </section>
+            <br><br>
+            <section id="box">
+                <h3>CSS Box Model:</h3>
+                <p>
+                    The CSS box model is a crucial concept for designing web pages because every HTML element is treated as a rectangular box. 
+                    Each box consists of content, padding, border, and margin. The content is the actual text, image, or media inside the element. 
+                    Padding creates space between the content and the border, while the border wraps around the padding. Margin is the outermost space that separates the element from surrounding elements. 
+                    Understanding the box model allows developers to control spacing, alignment, and sizing effectively. 
+                    In addition to the box model, CSS provides various layout techniques to organize content on a webpage. 
+                    The display property determines how elements are rendered, whether as block, inline, or inline-block. 
+                    Positioning options such as static, relative, absolute, fixed, and sticky allow precise placement of elements. 
+                    Modern layout methods like Flexbox and CSS Grid enable developers to create responsive, structured, and dynamic page designs. 
+                    Flexbox is ideal for one-dimensional layouts, managing rows or columns efficiently, while CSS Grid allows two-dimensional layouts with rows and columns. 
+                    By mastering the box model and layout techniques, web developers can create visually appealing, consistent, and flexible websites that look great on all devices.
+                </p>
+            </section>
+            <br><br>
+            <section id="style">
+                <h3>CSS Effects, Transitions, and Animations:</h3>
+                <p>
+                    CSS provides a variety of visual effects and interactivity to make web pages more engaging. 
+                    One of the simplest effects is changing styles on user interaction using pseudo-classes like <code>:hover</code>, <code>:focus</code>, and <code>:active</code>. 
+                    For example, you can change the color, background, or border of a button when a user hovers over it. 
+                    CSS transitions allow these style changes to happen smoothly over a specified duration rather than instantly, creating a more polished experience. 
+                    By defining properties such as <code>transition-property</code>, <code>transition-duration</code>, and <code>transition-timing-function</code>, developers can control which styles animate, how long the animation lasts, and the speed curve of the animation. 
+                    CSS animations take this a step further by allowing complex sequences of changes using <code>@keyframes</code>. 
+                    With keyframes, you can define multiple stages of an animation, changing properties like position, size, opacity, color, or rotation over time. 
+                    These effects not only improve the visual appeal of websites but also enhance usability and user engagement by providing feedback and dynamic content. 
+                    By mastering CSS effects, transitions, and animations, developers can create modern, interactive, and responsive web pages that capture users’ attention and provide a smooth browsing experience.
+                </p>
+            </section>
+        </div>
+    </main>
+    <br><br>
+    <footer>
+        Priyanshu Gupta &copy; 2025
+    </footer>
+</body>
+</html>
+

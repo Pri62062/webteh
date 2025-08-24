@@ -1,0 +1,149 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: white;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding-top: 120px; 
+    font-family: 'Poppins', sans-serif;
+}
+
+
+#nav { 
+    background-color: rgb(159, 159, 201);
+    width: 100%;
+    height: 100px;
+    border: 5px solid black;
+    border-radius: 10px;
+    position: fixed;
+    top: 0;  
+    left: 0; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.h, .c, .j {
+    font-weight: bold;
+    margin: 0 20px;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;  
+    align-items: center;      
+    min-height: 100vh;
+    margin: 0;
+}
+
+#a {
+    height: 300px;
+    width: 400px;
+    border-radius: 30px;
+}
+
+#h1, #h2, #fun {
+    background: linear-gradient(to right, #ccb4ac, #4b1c96);
+    -webkit-background-clip: text;  
+    -webkit-text-fill-color: transparent;
+    text-align: center;
+}
+
+#h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#fun {
+    margin-top: 40px;
+    font-size: 30px;
+}
+
+#h2 {
+    font-size: 48px;
+    margin-top: 40px;
+}
+
+
+#para,#pp {
+    color: rgb(93, 93, 185);
+}
+
+#para {
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+#pp {
+    font-size: 20px;
+    margin-top: 50px;
+}
+
+
+.container {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+
+.leftDiv {
+    float: left;
+    width: 20%;
+    padding: 20px;
+    border: 3px solid rgb(46, 17, 237);
+    border-radius: 20px;
+    box-shadow: 5px 10px 50px rgb(131, 118, 230);
+}
+
+.rightDiv {
+    float: right;
+    width: 75%;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li > a {
+    font-size: 15px;
+    color: black;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+}
+
+
+footer {
+    clear: both;
+    background-color: rgb(225, 225, 235);
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    padding: 20px 0;
+}
+
+
+#logo {
+    width: 80px;
+    height: auto;
+    border-radius: 50%;
+    position: absolute;
+    top: 5px; 
+    left: 20px; 
+}
+
+      
+    
+
+
